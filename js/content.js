@@ -28,7 +28,7 @@ const GAME = {
   personal: {
     recipient: "",
     sender: "Haley",
-    ending: "From screaming at one another in Portal 2 to increasingly elaborate hobbies involving dice, D&D, 3D printers, swords and conquering virtual civilisations, I'm very glad we became friends. I hope you enjoyed this thoroughly unnecessary amount of puzzle-based suffering. Merry Christmas! 💜"
+    ending: "I am so very thankful for you and really cannot imagine a better person to spend christmas with! Merry Christmas! 💜"
   },
   rooms: [
     {id:"veranda",name:"Veranda",icon:"✦",scene:"veranda",description:"A heatwave, tinsel, and an unusually suspicious Christmas delivery.",objects:[
