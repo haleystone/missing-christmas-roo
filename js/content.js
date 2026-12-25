@@ -28,7 +28,7 @@ const GAME = {
   personal: {
     recipient: "",
     sender: "Haley",
-    ending: "I am so very thankful for you and really cannot imagine a better person to spend christmas with! Merry Christmas! 💜"
+    ending: "I am so very thankful for you and really cannot imagine a better person to spend christmas with! Since you love escape rooms and I would love to see your dreams come true, consider this your first investment into Vector (check your bank account). Merry Christmas! 💜"
   },
   rooms: [
     {id:"veranda",name:"Veranda",icon:"✦",scene:"veranda",description:"Someone's left a few things by the front door.",objects:[
@@ -60,7 +60,7 @@ const GAME = {
       {id:"printer",name:"3D printer terminal",icon:"▣",x:40,y:28,action:"puzzle",puzzle:"printer"},
       {id:"bench",name:"Workbench",icon:"✎",x:48,y:65,action:"evidence",evidence:"printerjobs"}
     ]},
-    {id:"hideout",name:"Bush hideout",icon:"✧",scene:"hideout",description:"So this is where the he has been hiding has been hiding.",requires:["esky"],objects:[
+    {id:"hideout",name:"Bush hideout",icon:"✧",scene:"hideout",description:"So this is where he has been hiding.Sneaky",requires:["esky"],objects:[
       {id:"warboard",name:"Strategy board",icon:"♜",x:22,y:68,action:"puzzle",puzzle:"strategy"},
       {id:"final",name:"Kyle's final lock",icon:"▣",x:83,y:60,action:"puzzle",puzzle:"final"},
       {id:"sign",name:"Signpost",icon:"✎",x:60,y:44,action:"notice",text:"A sign reads: 'No shortcuts. Yes, I know you are good at escape rooms.'"}
